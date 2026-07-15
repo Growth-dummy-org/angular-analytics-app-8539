@@ -1,0 +1,15 @@
+# angular-analytics-app-8539
+
+Angular analytics single-page app
+
+## Stack
+
+Angular 18 · TypeScript (standalone component)
+
+## Develop
+
+```bash
+npm install
+npm start        # ng serve
+npm run build
+```
